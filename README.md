@@ -7,5 +7,3 @@
 <p align="center">
   <img src="https://monekeytype-plugin.vercel.app/api/insight?username=Subahehe" alt="Monkeytype Stats" />
 </p>
-
-![Monkeytype Streak](https://monkeytype-svg.vercel.app/api/streak?username=Subahehe)
