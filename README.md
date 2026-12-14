@@ -1,4 +1,4 @@
-<img src="Assets/banner%20dadi.jpeg" alt="Banner" width="100%" />
+<img src="Assets/banner_dadi_banget.png" alt="Banner" width="100%" />
 
 ## ⌨️ Monkeytype
 
