@@ -1,6 +1,6 @@
-## Bocchi The Rock Enjoyer
-
 <img src="Assets/banner_dadi_banget.webp" alt="Banner" width="100%" />
+
+## About Me
 
 <p align="center">
   <img src="Assets/card-hq.gif" alt="Subahehe profile card" width="100%" />
