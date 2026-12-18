@@ -2,6 +2,10 @@
 
 <img src="Assets/banner_dadi_banget.webp" alt="Banner" width="100%" />
 
+<p align="center">
+  <img src="Assets/card-hq.gif" alt="Subahehe profile card" width="520" />
+</p>
+
 ## ⌨️ Monkeytype
 
 <p align="center">
